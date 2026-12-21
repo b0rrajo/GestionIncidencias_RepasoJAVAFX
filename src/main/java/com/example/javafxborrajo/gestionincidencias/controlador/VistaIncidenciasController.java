@@ -15,5 +15,6 @@ public class VistaIncidenciasController {
     private void inicializarDatos(){
         //cargar datos en combobox y tableview
         vistaIncidencias.getCmbPrioridad().getItems().setAll(Prioridad.values());
+        vistaIncidencias.getTblIncidencias().setItems(listaIncidencias.getListaIncidencias());
     }
 }

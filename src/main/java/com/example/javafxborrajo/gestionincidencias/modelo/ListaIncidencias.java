@@ -22,6 +22,10 @@ public class ListaIncidencias {
 
     }
 
+    public ObservableList<Incidencia> getListaIncidencias() {
+        return ListaIncidencias;
+    }
+
     public void removeIncidencia(Incidencia incidencia) {
         if(incidencia != null) {
             this.ListaIncidencias.remove(incidencia);
