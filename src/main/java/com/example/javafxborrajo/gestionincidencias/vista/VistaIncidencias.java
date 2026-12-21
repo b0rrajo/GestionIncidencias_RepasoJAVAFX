@@ -33,7 +33,8 @@ public class VistaIncidencias extends BorderPane {
         VBox panelTabla = new VBox(10);
         panelTabla.setSpacing(10);
         panelTabla.setPadding(new Insets(10,10,10,10));
-        TableView<Incidencia> tblIncidencias = new TableView<>();
+        tblIncidencias = new TableView<>();
+
         TableColumn<Incidencia, Integer> colId = new TableColumn<>("id");
         colId.setCellValueFactory(new PropertyValueFactory<>("id"));
         TableColumn<Incidencia, String> colTitulo = new TableColumn<>("titulo");
@@ -63,7 +64,7 @@ public class VistaIncidencias extends BorderPane {
         btnEliminar = new Button("Eliminar selecionados");
         btnCargarDatosPorDefecto = new Button("Cargar como resuelto");
         btnListarNoResueltas = new Button("Listar como resuelto");
-        btnEditarIncidencia = new Button("Editar como resuelto");
+        btnEditarIncidencia = new Button("Editar Incidencia");
         panelBotones.getChildren().addAll(
                 btnMarcarResuelta,
                 btnEliminar,
@@ -76,6 +77,7 @@ public class VistaIncidencias extends BorderPane {
 
     private VBox crearFormulario() {
         VBox panelFormulario = new VBox(20);
+        panelFormulario.setPadding(new Insets(10,10,10,10));
         Label lblCabecera = new Label("Nueva Incidencia");
         Label lblTitulo = new Label("Titulo");
         Label lblEquipo = new Label("Equipo");

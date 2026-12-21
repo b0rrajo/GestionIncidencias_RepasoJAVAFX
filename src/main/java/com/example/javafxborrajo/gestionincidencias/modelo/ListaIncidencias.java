@@ -8,6 +8,7 @@ public class ListaIncidencias {
 
     public ListaIncidencias() {
         ListaIncidencias = FXCollections.observableArrayList();
+        cargarDatosPorDefecto();
 
     }
 
