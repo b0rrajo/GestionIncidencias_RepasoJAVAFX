@@ -14,7 +14,7 @@ public class VistaEditarIncidenciasController {
 
     private void cargarDatos() {
         vista.getTxtId().setText(String.valueOf(incidencia.getId()));
-        vista.getTxtEquipo().setText(incidencia.getTitulo());
+        vista.getTxtTitulo().setText(incidencia.getTitulo());
         vista.getTxtEquipo().setText(incidencia.getEquipo());
         vista.getCmbPrioridad().setValue(incidencia.getPrioridad());
         vista.getChkResuelto().setSelected(incidencia.isResuelta());
