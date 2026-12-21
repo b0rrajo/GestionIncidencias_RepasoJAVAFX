@@ -30,7 +30,7 @@ public class VistaIncidenciasController {
         if(inci != null){
             System.out.println("abrimos una ventana para..." + inci.getTitulo());
             VistaEditarIncidencias vistaEditar = new VistaEditarIncidencias();
-
+            VistaEditarIncidenciasController vec = new VistaEditarIncidenciasController(vistaEditar, inci);
             Stage stagePrincipal = (Stage)  vistaIncidencias.getScene().getWindow();
             Stage stageEditar = new Stage();
             stageEditar.setScene(new Scene(vistaEditar));
