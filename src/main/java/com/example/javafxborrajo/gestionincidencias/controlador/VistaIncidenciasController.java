@@ -38,6 +38,8 @@ public class VistaIncidenciasController {
             stageEditar.initModality(Modality.WINDOW_MODAL);
             stageEditar.setTitle("Editar Incidencia");
             stageEditar.showAndWait();
+
+            vistaIncidencias.getTblIncidencias().refresh();
         }
     }
 

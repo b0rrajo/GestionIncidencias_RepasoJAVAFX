@@ -1,5 +1,7 @@
 package com.example.javafxborrajo.gestionincidencias.modelo;
 
+import javax.swing.*;
+
 public class Incidencia {
     private int id;
     private String titulo;
